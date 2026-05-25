@@ -1,0 +1,143 @@
+[
+  {
+    "id": "cryoamp",
+    "title": "CRYOAMP",
+    "description": "Player musicale sperimentale con interfaccia immersiva e controlli custom.",
+    "category": "Music Tool",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Audio UI"
+    ],
+    "status": "Experiment",
+    "year": "2026",
+    "demo": "cryoamp/",
+    "repo": "https://github.com/levysoft",
+    "image": "",
+    "featured": true
+  },
+  {
+    "id": "nostr-blog",
+    "title": "Nostr Blog Lab",
+    "description": "Esperimento per pubblicare e leggere contenuti lunghi in stile blog su Nostr.",
+    "category": "Web Experiment",
+    "tags": [
+      "HTML",
+      "JavaScript",
+      "Nostr",
+      "Static"
+    ],
+    "status": "Prototype",
+    "year": "2026",
+    "demo": "nostr-blog/",
+    "repo": "https://github.com/levysoft",
+    "image": "",
+    "featured": true
+  },
+  {
+    "id": "saharan-dust",
+    "title": "Saharan Dust Forecast",
+    "description": "Concept visuale per classificare eventi di polvere sahariana, pioggia e deposito.",
+    "category": "Data Tool",
+    "tags": [
+      "Python",
+      "Weather",
+      "Data",
+      "CLI"
+    ],
+    "status": "Prototype",
+    "year": "2026",
+    "demo": "",
+    "repo": "https://github.com/levysoft",
+    "image": "",
+    "featured": true
+  },
+  {
+    "id": "train-watch",
+    "title": "Train Watch",
+    "description": "Utility sperimentale per monitorare treni, fermate, ritardi e stati di arrivo.",
+    "category": "Utility",
+    "tags": [
+      "Python",
+      "API",
+      "CLI",
+      "Transport"
+    ],
+    "status": "Experiment",
+    "year": "2026",
+    "demo": "",
+    "repo": "https://github.com/levysoft",
+    "image": "",
+    "featured": false
+  },
+  {
+    "id": "static-ui-gallery",
+    "title": "Static UI Gallery",
+    "description": "Raccolta di interfacce statiche, landing page e prove grafiche in HTML e CSS.",
+    "category": "UI Experiment",
+    "tags": [
+      "HTML",
+      "CSS",
+      "Design"
+    ],
+    "status": "Live",
+    "year": "2026",
+    "demo": "static-ui-gallery/",
+    "repo": "https://github.com/levysoft",
+    "image": "",
+    "featured": false
+  },
+  {
+    "id": "github-repo-radar",
+    "title": "GitHub Repo Radar",
+    "description": "Idea per valutare repository GitHub con segnali più interessanti del solo numero di stelle.",
+    "category": "Research Tool",
+    "tags": [
+      "GitHub",
+      "Metrics",
+      "JavaScript"
+    ],
+    "status": "Work in Progress",
+    "year": "2026",
+    "demo": "github-repo-radar/",
+    "repo": "https://github.com/levysoft",
+    "image": "",
+    "featured": false
+  },
+  {
+    "id": "music-page",
+    "title": "Colderflame Music Page",
+    "description": "Pagina statica per organizzare brani, singoli, album e playlist musicali.",
+    "category": "Music Tool",
+    "tags": [
+      "HTML",
+      "CSS",
+      "Music",
+      "Portfolio"
+    ],
+    "status": "Prototype",
+    "year": "2026",
+    "demo": "music-page/",
+    "repo": "https://github.com/levysoft",
+    "image": "",
+    "featured": false
+  },
+  {
+    "id": "event-paths",
+    "title": "Event Paths",
+    "description": "Prototipo interattivo per visualizzare catene di eventi, alternative e scenari what if.",
+    "category": "Web Experiment",
+    "tags": [
+      "JavaScript",
+      "Timeline",
+      "What If"
+    ],
+    "status": "Prototype",
+    "year": "2026",
+    "demo": "event-paths/",
+    "repo": "https://github.com/levysoft",
+    "image": "",
+    "featured": false
+  }
+]
